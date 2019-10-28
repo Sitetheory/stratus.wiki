@@ -1,5 +1,6 @@
 ## Stratus
-#### [Home](https://github.com/Sitetheory/stratus/wiki)
+* [Home](https://github.com/Sitetheory/stratus/wiki)
+* Installation
 #### Packages
 <!--* Angular-->
 <!--* AngularJs-->
