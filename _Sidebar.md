@@ -1,4 +1,4 @@
-### Stratus
+## Stratus
 #### [Home](https://github.com/Sitetheory/stratus/wiki)
 #### Packages
 <!--* Angular-->
