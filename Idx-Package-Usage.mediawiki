@@ -1,0 +1,71 @@
+[[Home]] / Packages / [[Idx-Package|Idx]]
+----
+= Idx Widget Usage =
+
+We recommend appending `data-` to any Stratus HTML data attributes to be most compatible with all browsers. e.g.: `ng-model='model'` could be written as `data-ng-model='model`. For shorthand and readable sake, we will omit appending this from data attributes in this informational.
+
+All widgets are actively under heavy development and options/usages are subject to possible changes.
+
+----
+
+=== Idx Property List ===
+
+```html
+<stratus-idx-property-list></stratus-idx-property-list>
+```
+
+==== Widget Options ====
+
+{| 
+|+ Widget Options
+|-
+! Parameter
+! Type
+! Default
+! Description
+|-
+! element-id
+| string
+| 
+| To be targeted and controllable with the Search widget, a `element-id` must be defined. This value will be the same as the Search widget's `list-id`.
+|-
+! token-url
+| string
+| 
+| To determine what datasources the Idx widgets are able to pull from and their temporary credentials, a `token-url` directs to the location that manages this widget's subscription and provides what Idx servers it has access to.
+|-
+! details-link-popup
+| boolean
+| true
+| By default, will have a dialog popup of a Listing displayed onto the current page when a listing is clicked.<br/>
+If set to false, will load a new dedicated window with search options to load details for the selected listing. Further controlled with `<b>details-link-url<b>/` and `<b>details-link-target</b>`
+|-
+! details-link-url
+| string
+| 
+| If ever opening a listing not as a popup, will define the URL path to the Details widget
+|-
+! details-link-target
+| string
+| '_self'
+| If ever opening a listing not as a popup, will define how to open the page as a normal link. Any usable HTML <b>'_target'</b> attribute such as '_self' or '_blank'
+|-
+! details-template
+| string
+|-
+! order-options
+|-
+! google-api-key
+| string
+|
+|-
+! options
+| json
+|
+|-
+! template
+| string
+|
+|}
+
+
