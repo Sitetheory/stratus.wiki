@@ -1,4 +1,4 @@
 #### [Home](https://github.com/Sitetheory/stratus/wiki)
 #### Packages
-* Idx
+* [Idx](https://github.com/Sitetheory/stratus/wiki/Idx-Package)
 * Swiper
