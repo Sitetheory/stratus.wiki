@@ -9,6 +9,7 @@
 <!--* Boot-->
 <!--* Core-->
 * [Idx](https://github.com/Sitetheory/stratus/wiki/Idx-Package)
+* * [Usage](https://github.com/Sitetheory/stratus/wiki/Idx-Package-Usage)
 <!--* React-->
 <!--* Runtime-->
 <!--* Swiper-->
