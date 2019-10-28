@@ -1,4 +1,12 @@
 #### [Home](https://github.com/Sitetheory/stratus/wiki)
 #### Packages
+<!--* Angular-->
+<!--* AngularJs-->
+<!--* AngularJs-Extras-->
+<!--* Backend-->
+<!--* Boot-->
+<!--* Core-->
 * [Idx](https://github.com/Sitetheory/stratus/wiki/Idx-Package)
-* Swiper
+<!--* React-->
+<!--* Runtime-->
+<!--* Swiper-->
