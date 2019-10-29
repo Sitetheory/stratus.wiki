@@ -37,8 +37,8 @@ All widgets are actively under heavy development and options/usages are subject 
 ! details-link-popup
 | boolean
 | true
-| By default, will have a dialog popup of a Listing displayed onto the current page when a listing is clicked.<br/>
-If set to false, will load a new dedicated window with search options to load details for the selected listing. Further controlled with `<b>details-link-url<b>/` and `<b>details-link-target</b>`
+| By default, will have a dialog popup of a Listing displayed onto the current page when a listing is clicked. 
+<br/>If set to false, will load a new dedicated window with search options to load details for the selected listing. Further controlled with `<b>details-link-url<b>/` and `<b>details-link-target</b>`
 |-
 ! details-link-url
 | string
@@ -52,20 +52,29 @@ If set to false, will load a new dedicated window with search options to load de
 |-
 ! details-template
 | string
+| 'details'
+| The file name in which is loaded for the view of the <b>Details</b> widget. The name will automatically be appended with '.component.min.html'. The default is 'details.component.html'. This view is used if a <b>popup</b> appears rather than loading the Details widget on a fresh page.
+<br/><i>TODO</i>: Will need to allow setting a custom path of views outside the library directory.
 |-
 ! order-options
 |-
 ! google-api-key
 | string
 |
+| For map support, client will need to provide a Google Maps Api key. With current functionality, just the free api key with iFrame support will do.
+<br/>See [https://developers.google.com/maps/documentation/embed/get-api-key| Google Documentation]
 |-
 ! options
 | json
 |
+| Considering renaming parameter to "<b>query</b>"
+<br/>See [[#query-options|Query Options]] below
 |-
 ! template
 | string
-|
+| 'list'
+| The file name in which is loaded for the view of the widget. The name will automatically be appended with '.component.min.html'. The default is 'list.component.html
+<br/><i>TODO</i>: Will need to allow setting a custom path of views outside the library directory.
 |}
 
-
+==== Query Options ====
