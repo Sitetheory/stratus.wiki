@@ -2,22 +2,29 @@
 ----
 = Idx Widget Usage =
 
-We recommend appending `data-` to any Stratus HTML data attributes to be most compatible with all browsers. e.g.: `ng-model='model'` could be written as `data-ng-model='model`. For shorthand and readable sake, we will omit appending this from data attributes in this informational.
+We recommend appending `data-` to any Stratus HTML data attributes to be most compatible with all browsers. e.g.: <i>ng-model='model'</i> could be written as <i>data-ng-model='model'</i>. For shorthand and readability sake, we will omit appending this from data attributes in this informational.
 
 All widgets are actively under heavy development and options/usages are subject to possible changes.
 
 ----
 
-=== Idx Property List ===
+== Property List ==
 
 ```html
 <stratus-idx-property-list></stratus-idx-property-list>
 ```
+```html
+<stratus-idx-property-list
+   element-id="primary-list"
+   token-url="https://domain.com/api/token"
+   google-api-key="XxXxXxXxXxXx"
+></stratus-idx-property-list>
+```
 
-==== Widget Options ====
+=== Widget Parameters ===
 
 {| 
-|+ Widget Options
+|+ Widget Parameters
 |-
 ! Parameter !! Type !! Default !! Description
 |-
@@ -48,17 +55,29 @@ All widgets are actively under heavy development and options/usages are subject 
 ! order-options || json ||
 | The possible orders displayed as a user selectable option.
 <br/>Defaults to 
-<br/>{
-<br/>'Price (high to low)': '-ListPrice',
-<br/>'Price (low to high)': 'ListPrice'
-<br/>}
+```js
+{
+'Price (high to low)': '-ListPrice',
+'Price (low to high)': 'ListPrice'
+}
+```
 |-
 ! options || json ||
 | Considering renaming parameter to "<b>query</b>"
 <br/>See [[Idx-Package-Usage#query-options|Query Options]] below
 |}
 
-==== Query Options ====
+== Property Details ==
+
+```html
+<stratus-idx-property-details></stratus-idx-property-details>
+```
+
+=== Widget Parameters ===
+
+<b>TODO</b>
+
+== Query Options ==
 
 {| 
 ! Parameter !! Type !! Default !! Description
