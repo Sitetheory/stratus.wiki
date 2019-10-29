@@ -89,7 +89,11 @@ All widgets are actively under heavy development and options/usages are subject 
 |-
 | perPage || number || 25 || The number of results to display per page.
 |-
-| images || boolean<br/>json || {limit:1} || The query of images that is allowed to be provided. Allows limiting how many images to display to reduce bandwidth and decrease load times
+| images || boolean<br/>json || 
+```js
+{limit:1}
+```
+| The query of images that is allowed to be provided. Allows limiting how many images to display to reduce bandwidth and decrease load times
 |-
 | where || json ||
 | Raw Results querying. Generally, each field can be searched, such as 'City', 'Status', 'ListingType', ect.
