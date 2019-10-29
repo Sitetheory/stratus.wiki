@@ -19,62 +19,61 @@ All widgets are actively under heavy development and options/usages are subject 
 {| 
 |+ Widget Options
 |-
-! Parameter
-! Type
-! Default
-! Description
+! Parameter !! Type !! Default !! Description
 |-
-! element-id
-| string
-| 
+! element-id || string ||  
 | To be targeted and controllable with the Search widget, a `element-id` must be defined. This value will be the same as the Search widget's `list-id`.
 |-
-! token-url
-| string
-| 
+! token-url || string ||
 | To determine what datasources the Idx widgets are able to pull from and their temporary credentials, a `token-url` directs to the location that manages this widget's subscription and provides what Idx servers it has access to.
 |-
-! details-link-popup
-| boolean
-| true
-| By default, will have a dialog popup of a Listing displayed onto the current page when a listing is clicked. 
-<br/>If set to false, will load a new dedicated window with search options to load details for the selected listing. Further controlled with `<b>details-link-url<b>/` and `<b>details-link-target</b>`
-|-
-! details-link-url
-| string
-| 
-| If ever opening a listing not as a popup, will define the URL path to the Details widget
-|-
-! details-link-target
-| string
-| '_self'
-| If ever opening a listing not as a popup, will define how to open the page as a normal link. Any usable HTML <b>'_target'</b> attribute such as '_self' or '_blank'
-|-
-! details-template
-| string
-| 'details'
-| The file name in which is loaded for the view of the <b>Details</b> widget. The name will automatically be appended with '.component.min.html'. The default is 'details.component.html'. This view is used if a <b>popup</b> appears rather than loading the Details widget on a fresh page.
-<br/><i>TODO</i>: Will need to allow setting a custom path of views outside the library directory.
-|-
-! order-options
-|-
-! google-api-key
-| string
-|
+! google-api-key || string ||
 | For map support, client will need to provide a Google Maps Api key. With current functionality, just the free api key with iFrame support will do.
 <br/>See [https://developers.google.com/maps/documentation/embed/get-api-key| Google Documentation]
 |-
-! options
-| json
-|
+! details-link-popup || boolean || true || By default, will have a dialog popup of a Listing displayed onto the current page when a listing is clicked. 
+<br/>If set to false, will load a new dedicated window with search options to load details for the selected listing. Further controlled with `<b>details-link-url<b>/` and `<b>details-link-target</b>`
+|-
+! details-link-url || string || 
+| If ever opening a listing not as a popup, will define the URL path to the Details widget.
+|-
+! details-link-target || string || '_self' || If ever opening a listing not as a popup, will define how to open the page as a normal link. Any usable HTML <b>'_target'</b> attribute such as '_self' or '_blank'.
+|-
+! details-template || string || 'details' || The file name in which is loaded for the view of the <b>Details</b> widget. The name will automatically be appended with '.component.min.html'. The default is 'details.component.html'. This view is used if a <b>popup</b> appears rather than loading the Details widget on a fresh page.
+<br/><i>TODO</i>: Will need to allow setting a custom path of views outside the library directory.
+|-
+! template || string || 'list' || The file name in which is loaded for the view of the widget. The name will automatically be appended with '.component.min.html'. The default is 'list.component.html'.
+<br/><i>TODO</i>: Will need to allow setting a custom path of views outside the library directory.
+|-
+! order-options || json ||
+| The possible orders displayed as a user selectable option.
+<br/>Defaults to 
+<br/>{
+<br/>'Price (high to low)': '-ListPrice',
+<br/>'Price (low to high)': 'ListPrice'
+<br/>}
+|-
+! options || json ||
 | Considering renaming parameter to "<b>query</b>"
 <br/>See [[Idx-Package-Usage#query-options|Query Options]] below
-|-
-! template
-| string
-| 'list'
-| The file name in which is loaded for the view of the widget. The name will automatically be appended with '.component.min.html'. The default is 'list.component.html
-<br/><i>TODO</i>: Will need to allow setting a custom path of views outside the library directory.
 |}
 
 ==== Query Options ====
+
+{| 
+! Parameter !! Type !! Default !! Description
+|-
+| order || string || 
+| The order in which results will be displayed based on Field. Such as '-ListPrice' would list the Field 'ListPrice' in reverse, being the highest number first.
+|-
+| page || number || 1 || The page number of load.
+|-
+| perPage || number || 25 || The number of results to display per page.
+|-
+| images || boolean<br/>json || {limit:1} || The query of images that is allowed to be provided. Allows limiting how many images to display to reduce bandwidth and decrease load times
+|-
+| where || json ||
+| Raw Results querying. Generally, each field can be searched, such as 'City', 'Status', 'ListingType', ect.
+<br>See Further details below
+<br/>
+|}
