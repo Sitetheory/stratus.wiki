@@ -68,7 +68,7 @@ All widgets are actively under heavy development and options/usages are subject 
 | json
 |
 | Considering renaming parameter to "<b>query</b>"
-<br/>See [[#query-options|Query Options]] below
+<br/>See [[Idx-Package-Usage#query-options|Query Options]] below
 |-
 ! template
 | string
