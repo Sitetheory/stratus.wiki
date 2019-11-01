@@ -1,4 +1,48 @@
 [[Home]] / Packages / [[Swiper-Package|Swiper]]
 ----
 = Swiper Widget Usage =
+
+We recommend appending `data-` to any Stratus HTML data attributes to be most compatible with all browsers. e.g.: <i>ng-model='model'</i> could be written as <i>data-ng-model='model'</i>. For shorthand and readability sake, we will omit appending this from data attributes in this informational.
+
+All widgets are actively under heavy development and options/usages are subject to possible changes.
+
+Stratus' Swiper Carousel was built with [https://swiperjs.com/ Swiper]. There can be additional details found in the [https://swiperjs.com/api/#parameters Swiper Api documentation] if it is not found here.
+
+----
+
+== Carousel ==
+
+```html
+<stratus-swiper-carousel
+   data-slides='["https://foo.com/image1","https://foo.com/image2","https://foo.com/image3"]'
+></stratus-swiper-carousel>
+```
+```html
+<stratus-swiper-carousel
+   init-now="model.completed"
+   data-slides="images"
+   autoplay="true"
+   pagination="numberBullet"
+></stratus-swiper-carousel>
+```
+
+=== Widget Parameters ===
+
+{| 
+|+ Widget Parameters
+|-
+! Parameter !! Type !! Default !! Description
+|-
+! slides || json ||  
+| A json array of <b>strings</b> or <b>objects</b>. With a array of strings, supplying image URLs will load a list of images in the carousel. For detailed information on an array of objects see [[Swiper-Package-Usage#slide-image|SlideImage]] below.
+|-
+! slides || json ||  
+| A json array of <b>strings</b> or <b>objects</b>. With a array of strings, supplying image URLs will load a list of images in the carousel. For detailed information on an array of objects see [[Swiper-Package-Usage#slide-image|SlideImage]] below.
+|-
+|}
+
+=== SlideImage ===
+=== Examples ===
+
+
 TODO
