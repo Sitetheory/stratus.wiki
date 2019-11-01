@@ -34,9 +34,9 @@ Stratus' Swiper Carousel was built with [https://swiperjs.com/ Swiper]. There ca
 ! Parameter !! Type !! Default !! Description
 |-
 ! slides || json ||  
-| A json array of <b>strings</b> or <b>objects</b>. With a array of strings, supplying image URLs will load a list of images in the carousel. For detailed information on an array of objects see [[Swiper-Package-Usage#slide-image|SlideImage]] below.
+| A json array of <b>strings</b> or <b>objects</b>. With a array of strings, supplying image URLs will load a list of images in the carousel. For detailed information on an array of objects see [[Swiper-Package-Usage#slideimage|SlideImage]] below.
 * Strings: Array of URLS to an image, e.g. ["https://domain.com/image1.jpg", "https://domain.com/image2.jpg"]
-* Objects: Array of standard Slide Objects (see [[Swiper-Package-Usage#slide-image|SlideImage]]), e.g. <nowiki>[{src: "https://domain.com/image1", link:"http://domain.com/foo"}]</nowiki>
+* Objects: Array of standard Slide Objects (see [[Swiper-Package-Usage#slideimage|SlideImage]]), e.g. <nowiki>[{src: "https://domain.com/image1", link:"http://domain.com/foo"}]</nowiki>
 |-
 ! loop || boolean || true
 | During pagination, allows a the last slide to return to the very first slide.
