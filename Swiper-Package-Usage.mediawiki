@@ -35,10 +35,31 @@ Stratus' Swiper Carousel was built with [https://swiperjs.com/ Swiper]. There ca
 |-
 ! slides || json ||  
 | A json array of <b>strings</b> or <b>objects</b>. With a array of strings, supplying image URLs will load a list of images in the carousel. For detailed information on an array of objects see [[Swiper-Package-Usage#slide-image|SlideImage]] below.
+<br>- Strings: Array of URLS to an image, e.g. ["https://domain.com/image1.jpg", "https://domain.com/image2.jpg"]
+<br>- Objects: Array of standard Slide Objects (see [[Swiper-Package-Usage#slide-image|SlideImage]]), e.g. <nowiki>[{src: "https://domain.com/image1", link:"http://domain.com/foo"}]</nowiki>
 |-
-! slides || json ||  
-| A json array of <b>strings</b> or <b>objects</b>. With a array of strings, supplying image URLs will load a list of images in the carousel. For detailed information on an array of objects see [[Swiper-Package-Usage#slide-image|SlideImage]] below.
+! loop || boolean || true
+| During pagination, allows a the last slide to return to the very first slide.
 |-
+! autoplay || boolean<br>json || false
+| Automatically changes the slide at set time intervals.
+<br>json:
+<br>- TODO: specify format for options of object, time (seconds or milliseconds?)
+|-
+! transition-effect || string || 'slide'
+| Sets the transition effect of pagination. i.e.: Changing to different slides.
+<br>Options: 'slide','fade,'cube,'coverflow','flip'
+<br>- TODO: Some transitions seem to have trouble with lazyLoad that we'll need to work on
+|-
+! pagination || boolean<br>string<br>json || false
+| Set how the pagination display is rendered for this carousel, if any. Setting to false (default) displays no pagination.
+<br>- boolean: true will deault to bullet pagination. false will disable pagination display
+<br>- string: 'fraction', 'progressbar', 'progressbarOpposite', 'numberBullet', 'bullet'
+<br>- json: TODO (move to another section)
+<br>--- clickable (boolean - default: false)
+<br>--- dynamicBullets (boolean - default: false)
+<br>--- dynamicMainBullets (integer - default: 1)
+<br>--- render (String): 'fraction', 'customFaction' (not complete), 'progressbar', 'progressbarOpposite', 'numberBullet', 'bullet'
 |}
 
 === SlideImage ===
