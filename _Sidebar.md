@@ -12,4 +12,5 @@
 * * [Usage](https://github.com/Sitetheory/stratus/wiki/Idx-Package-Usage)
 <!--* React-->
 <!--* Runtime-->
-<!--* Swiper-->
+* [Swiper](https://github.com/Sitetheory/stratus/wiki/Swiper-Package)
+* * [Usage](https://github.com/Sitetheory/stratus/wiki/Swiper-Package-Usage)
