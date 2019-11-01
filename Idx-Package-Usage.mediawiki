@@ -49,6 +49,15 @@ All widgets are actively under heavy development and options/usages are subject 
 ! details-template || string || 'details' || The file name in which is loaded for the view of the <b>Details</b> widget. The name will automatically be appended with '.component.min.html'. The default is 'details.component.html'. This view is used if a <b>popup</b> appears rather than loading the Details widget on a fresh page.
 <br/><i>TODO</i>: Will need to allow setting a custom path of views outside the library directory.
 |-
+! contact-name || string || 
+| If used, expects a string to identify the name of a point of contact. (such as office or person). Parameter will be passed to any Details popups.
+|-
+! contact-email || string || 
+| If used, expects full email address to publicly display and generate a clickable link for. Parameter will be passed to any Details popups.
+|-
+! contact-phone || string || 
+| If used, expects normalize phone number to publicly display and generate a tap-able link for. Parameter will be passed to any Details popups.
+|-
 ! template || string || 'list' || The file name in which is loaded for the view of the widget. The name will automatically be appended with '.component.min.html'. The default is 'list.component.html'.
 <br/><i>TODO</i>: Will need to allow setting a custom path of views outside the library directory.
 |-
