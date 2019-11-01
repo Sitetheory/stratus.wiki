@@ -1,1 +1,4 @@
+[[Home]] / Packages / [[Swiper-Package|Swiper]]
+----
+= Swiper Widget Usage =
 TODO
