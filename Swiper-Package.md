@@ -1,3 +1,6 @@
+[[Home]] / Packages
+
+---
 # @stratusjs/swiper
 [![npm version](https://badge.fury.io/js/%40stratusjs%2Fswiper.svg)](https://badge.fury.io/js/%40stratusjs%2Fswiper "View this project on npm")
 
@@ -8,7 +11,7 @@ AngularJS Swiper Carousel component to be used as an add on to StratusJS
 ### Stratus HTML Components enabled
 *   `<stratus-swiper-carousel></stratus-swiper-carousel>`
 
-[TODO]() More details and instructions
+See [[Swiper Package Usage]] for detailed instructions on usage and parameters.
 
 ---
 ## Frameworks & Libraries
