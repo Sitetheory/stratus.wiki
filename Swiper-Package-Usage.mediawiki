@@ -60,10 +60,45 @@ Stratus' Swiper Carousel was built with [https://swiperjs.com/ Swiper]. There ca
 <br>--- dynamicBullets (boolean - default: false)
 <br>--- dynamicMainBullets (integer - default: 1)
 <br>--- render (String): 'fraction', 'customFaction' (not complete), 'progressbar', 'progressbarOpposite', 'numberBullet', 'bullet'
+|-
+! init-now || reference ||
+| Specify a variable to watch. Delays initialization until provided variable exists/if not empty.
+<br>Useful for slideshows in which the slide data may not be available to render until after the page loads. Once `init-now` expresses true, the widget will attempt to initialize and use the provided slides.
+|-
+! slides-link-target || string || '_self'
+| If `slides` parameter doesn't have a [https://www.w3schools.com/tags/att_a_target.asp browser target], uses this option as its default instead of '_self'.
+|-
+! direction || 'horizontal'<br>'vertical' || 'horizontal'
+| Determine direction of slide movement.
+|-
+! round-lengths || boolean || true
+| Set to true to round values of slides width and height to prevent blurry texts on usual resolution screens (if you have such)
+|-
+! scale-height || boolean || true
+| Scales an image 'out' if it is too big for a the containing element to match to fit. Also centers all images that don't fit perfectly
+|-
+! allow-zoom || boolean || false
+| Allow Zooming into an image by double clicking or pinching on Mobile. Requires and force enabled scaleHeight
+|-
+! stretch-width || boolean || false
+| Allow image to stretch wider than the image provided to fill the element. May cause expected blurriness
+|-
+! auto-height || boolean || false
+| Resizes the entire element to match the height of the current slide. 
+<br><b>WARNING:</b> May cause resizing of this part of the page every time slide changes!
+|-
+! allow-touch-move || boolean || true
+| Allow moving the slides using a finger or mouse on slides directly (click/tap and drag)
+|-
+! lazy-load || boolean<br>json || true
+| Enables Lazy Loading to prevent everything from being fetched at once. This will lazy-load images only for the next and previous images to give a buffer.=
 |}
 
 === SlideImage ===
+
+ TODO
+
 === Examples ===
 
 
-TODO
+ TODO
