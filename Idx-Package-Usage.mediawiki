@@ -29,7 +29,7 @@ All widgets are actively under heavy development and options/usages are subject 
 ! Parameter !! Type !! Default !! Description
 |-
 ! element-id || string ||  
-| To be targeted and controllable with the Search widget, a `element-id` must be defined. This value will be the same as the Search widget's `list-id`.
+| To be targeted and controllable with the Search widget, a `element-id` must be defined. This value will be the same as the Search widget's `list-id` (See [[Idx-Package-Usage#property-search|Property Search]]). 
 |-
 ! token-url || string ||
 | To determine what datasources the Idx widgets are able to pull from and their temporary credentials, a `token-url` directs to the location that manages this widget's subscription and provides what Idx servers it has access to.
@@ -71,15 +71,44 @@ All widgets are actively under heavy development and options/usages are subject 
 }
 ```
 |-
-! options || json ||
-| Considering renaming parameter to "<b>query</b>"
-<br/>See [[Idx-Package-Usage#query-options|Query Options]] below
+! url-load || boolean || true
+| Allow query to be loaded initially from the URL
+|-
+! query || json ||
+| See [[Idx-Package-Usage#query-options|Query Options]] below
 |}
 
 == Property Details ==
 
 ```html
 <stratus-idx-property-details></stratus-idx-property-details>
+```
+
+```html
+<stratus-idx-property-details
+   token-url="https://domain.com/api/token"
+   google-api-key="XxXxXxXxXxXx"
+>
+</stratus-idx-property-details>
+```
+
+=== Widget Parameters ===
+
+<b>TODO</b>
+
+== Property Search ==
+
+```html
+<stratus-idx-property-search></stratus-idx-property-search>
+```
+
+```html
+<stratus-idx-property-search
+   list-id="primary_list"
+   token-url="https://domain.com/api/token"
+   google-api-key="XxXxXxXxXxXx"
+>
+</stratus-idx-property-search>
 ```
 
 === Widget Parameters ===
