@@ -1,3 +1,3 @@
-Welcome to the stratus wiki!
+Welcome to the Stratus wiki!
 
-This reference material is a means to provide detailed information for the public usage of Stratus and it's widgets
+This reference material is a means to provide detailed information for general usage of Stratus and its packages.
