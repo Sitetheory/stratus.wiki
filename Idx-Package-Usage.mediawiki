@@ -29,7 +29,7 @@ All widgets are actively under heavy development and options/usages are subject 
 ! Parameter !! Type !! Default !! Description
 |-
 ! element-id || string ||  
-| To be targeted and controllable with the Search widget, a `element-id` must be defined. This value will be the same as the Search widget's `list-id` (See [[Idx-Package-Usage#property-search|Property Search]]). 
+| To be targeted and controllable with the Search widget, a `element-id` must be defined. This value will be the same as the Search widget's `list-id` (See [[Idx-Package-Usage#property-search|Property Search]]).  Multiple Search widgets may attach to the same List widget but, a Search widget may only control a single List widget.
 |-
 ! token-url || string ||
 | To determine what datasources the Idx widgets are able to pull from and their temporary credentials, a `token-url` directs to the location that manages this widget's subscription and provides what Idx servers it has access to.
@@ -113,7 +113,27 @@ All widgets are actively under heavy development and options/usages are subject 
 
 === Widget Parameters ===
 
-<b>TODO</b>
+{|
+! Parameter !! Type !! Default !! Description
+|-
+! list-id || string ||  
+| Id of Property List widget to attach and control. The counterpart Property List widget's `element-id` must be defined and the same as this `list-id` (See [[Idx-Package-Usage#property-list|Property List]]). Multiple Search widgets may attach to the same List widget but, a Search widget may only control a single List widget.
+|-
+! token-url || string ||
+| To determine what datasources the Idx widgets are able to pull from and their temporary credentials, a `token-url` directs to the location that manages this widget's subscription and provides what Idx servers it has access to.
+|-
+! list-link-url || string || '/property/list'
+| If a List widget does not share the same page as this Search widget or they are not connected via `list-id`/`element-id`, searching will instead load a new page to where ever the List widget may be found (Url provided here).
+|-
+! list-link-target || string || '_self' || Combined with `list-link-url`, if ever searching on another page, this will define how to open the page as a normal link. Any usable HTML <b>'_target'</b> attribute such as '_self' or '_blank'.
+|-
+! template || string || 'search' || The file name in which is loaded for the view of the widget. The name will automatically be appended with '.component.min.html'. The default is 'search.component.html'.
+<br/><i>TODO</i>: Will need to allow setting a custom path of views outside the library directory.
+|-
+! options || json ||
+| Additional advanced parameters that may control what the Search interface displays. Only parameter used at this time is <b>selection</b>
+<br/><i>TODO</i>: instructions coming soon
+|}
 
 == Query Options ==
 
