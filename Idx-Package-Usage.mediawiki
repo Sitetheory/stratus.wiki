@@ -174,6 +174,21 @@ All widgets are actively under heavy development and options/usages are subject 
 ```
 | The query of images that is allowed to be provided. Allows limiting how many images to display to reduce bandwidth and decrease load times
 |-
+! service || number[] ||  
+|| Which service id's fetch a token/perform queries for. As this this a request for access, what tokens are actually returned is up to the digression of the url/provider. At the time of this writing, Gutensite and Sitetheory offer Idx Services with these values:
+* 0: Internal Listings
+* 1: MLS Listings Inc
+* 2: SFARMLS
+* 3: BAREIS
+* 7: Hawaii Information Services
+* 8: CCAR
+* 9: bridgeMLS
+* 10: HAR
+<br>Value example:
+```js
+[0, 2] // Internal Listings and SFARMLS
+```
+|-
 ! where || json ||
 | Raw Results querying. Generally, each field can be searched, such as 'City', 'Status', 'ListingType', ect.
 <br>See Further details below
