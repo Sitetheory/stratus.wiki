@@ -191,6 +191,57 @@ All widgets are actively under heavy development and options/usages are subject 
 |-
 ! where || json ||
 | Raw Results querying. Generally, each field can be searched, such as 'City', 'Status', 'ListingType', ect.
-<br>See Further details below
+<br>See See [[Idx-Package-Usage#where-query|Where Query]] below
 <br/>
+|}
+
+== Where Query ==
+
+Commonly used parameters for Where (all being optional):
+
+{| 
+! Parameter !! Type !! Description
+|-
+! MlsStatus || string[] || Current listing status.
+<br>Possible options include:
+* Active
+* Contract <i>(Pending or Contingent variations)</i>
+* Closed <i>(Off Market/Sold/Leased)</i>
+Defaults to:
+```js
+['Active']
+```
+|-
+! ListPriceMin || number || Listings put On Market at this last price minimum.
+|-
+! ListPriceMax || number || Listings put On Market at this last price maximum.
+|-
+! Bedrooms || number || Listings with this number of Bedrooms minimum.
+|-
+! Bathrooms || number || Listings with this number of total Bathrooms minimum.
+|-
+! ListingType || string[] || Type of listings to display
+<br>Possible options include (can vary between MLS'):
+* House
+* Condo
+* Townhouse
+* Multi-Family
+* Manufactured
+* Land
+* Other
+* Commercial
+* Commercial Business Op
+* Commercial Residential
+* Commercial Land
+Defaults to:
+```js
+['House', 'Condo', 'Townhouse']
+```
+|-
+! AgentLicense || string[] || Listings with Listing/Buyer (or Co Listing/Buyer) Agent.
+<br>May not yet be available to certain MLS' that do not provide the State License on Listings.
+<br>Example:
+```js
+['001234567']
+```
 |}
