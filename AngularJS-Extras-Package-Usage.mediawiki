@@ -21,6 +21,64 @@ All widgets are actively under heavy development and options/usages are subject 
 === single-click ===
 === src ===
 TODO
+
+==== Examples ====
+Directive added on to any normal image to attempt to progressive-load a higher quality image from Sitetheory CDN
+```html
+<img stratus-src src="https://domain.com/path/to/image.jpg"/>
+```
+Directive added on to any image with the image url set as a parameter will avoid loading the image immediately on DOM-load
+```html
+<img
+   stratus-src
+   data-src="https://domain.com/path/to/image.jpg"
+/>
+```
+```html
+<img stratus-src="https://domain.com/path/to/image.jpg"/>
+```
+Directive added on to any non-image Element will either use the image Url provided or background-image detected in css and attempt to progressive-load a higher quality image from Sitetheory CDN
+```html
+<div
+   stratus-src
+   style="background-image: url(https://domain.com/path/to/image.jpg);background-position: center;"
+></div>
+```
+```html
+<div
+   stratus-src="https://domain.com/path/to/image.jpg"
+   style="background-position: center;"
+></div>
+```
+Directive added to any Element with `<b>stratus-src-load="false"</b>` will still properly update the image src or background-image, but will not attempt to progressively upscale to a higher quality image.
+```html
+<img 
+   stratus-src="https://domain.com/path/to/image.jpg"
+   stratus-src-load="false"
+/>
+```
+```html
+<div
+   stratus-src="https://domain.com/path/to/image.jpg"
+   stratus-src-load="false"
+   style="background-position: center;"
+></div>
+```
+
+==== Parameters ====
+{|
+! Attribute !! Type !! Default !! Description
+|-
+! stratus-src || string (url) ||  
+| Sets the Url of a image to load as a `<i>background-image</i>` or `img` source. Parameter is not required. If a string is provided, it will take priority over the other attributes used.
+|-
+! src || string (url) ||
+| Alternative to the above <b>stratus-src</b>. Can alternatively use attribute <b>data-src</b> to Avoid loading as normal image on DOM-load
+|-
+! stratus-src-load || boolean ||
+| If Specifically provided `<i>false</i>`, will disable the Progressive-Loading functionality and not attempt to find a larger sized image in a Sitetheory environment. This is useful for images that are not apart of the SiteTheory CDN.
+|}
+
 === string-to-number ===
 === timestamp-to-date ===
 === trigger ===
