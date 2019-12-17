@@ -20,7 +20,8 @@ All widgets are actively under heavy development and options/usages are subject 
 === redactor ===
 === single-click ===
 === src ===
-TODO
+
+Used by added `<b>stratus-src</b>` to any Element, this directive is useful for altering any Element's background-image (css style) or src (attribute). Additionally, this may also be used to upscale an Sitetheory CDN derived image to a higher quality version based on the current size of the Element that it's loaded on.
 
 ==== Examples ====
 Directive added on to any normal image to attempt to progressive-load a higher quality image from Sitetheory CDN
