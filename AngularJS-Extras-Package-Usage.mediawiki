@@ -51,17 +51,17 @@ Directive added on to any non-image Element will either use the image Url provid
    style="background-position: center;"
 ></div>
 ```
-Directive added to any Element with `<b>stratus-src-load="false"</b>` will still properly update the image src or background-image, but will not attempt to progressively upscale to a higher quality image.
+Directive added to any Element with `<b>stratus-src-version="false"</b>` will still properly update the image src or background-image, but will not attempt to progressively upscale to a higher quality image.
 ```html
 <img 
    stratus-src="https://domain.com/path/to/image.jpg"
-   stratus-src-load="false"
+   stratus-src-version="false"
 />
 ```
 ```html
 <div
    stratus-src="https://domain.com/path/to/image.jpg"
-   stratus-src-load="false"
+   stratus-src-version="false"
    style="background-position: center;"
 ></div>
 ```
@@ -76,7 +76,7 @@ Directive added to any Element with `<b>stratus-src-load="false"</b>` will still
 ! src || string (url) ||
 | Alternative to the above <b>stratus-src</b>. Can alternatively use attribute <b>data-src</b> to Avoid loading as normal image on DOM-load
 |-
-! stratus-src-load || boolean ||
+! stratus-src-version || boolean<br>string ||
 | If Specifically provided `<i>false</i>`, will disable the Progressive-Loading functionality and not attempt to find a larger sized image in a Sitetheory environment. This is useful for images that are not apart of the SiteTheory CDN.
 |}
 
