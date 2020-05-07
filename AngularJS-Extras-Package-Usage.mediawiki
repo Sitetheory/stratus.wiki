@@ -11,6 +11,25 @@ All widgets are actively under heavy development and options/usages are subject 
 == Directives ==
 
 === base ===
+
+Not intended for direct usage. This directive intends to provide basic logic for extending the Stratus Auto-Loader for various contextual uses.
+
+=== dom-events ===
+
+Intended to add the DOM events that https://github.com/angular/angular.js/blob/master/src/ng/directive/ngEventDirs.js has missed. Such as:
+*;focusin
+:::''stratus-focusin'' (different than ''ng-focus'') You can focus any element directly so long as you add tabindex="-1" <br> Otherwise, this will always detect inner children being focused or directly on just input fields as opposed to ''ng-focus''
+*;'''focusout'''
+:::''stratus-focusout'' (different than ''ng-blur'') The opposite of ''stratus-focusin'', as it will detect unfocus the current and children of the current element.
+
+==== Examples ====
+```html
+<div 
+   stratus-focusin="functionToRunOnFocusIn();"
+   stratus-focusout="functionToRunOnFocusOut();"
+></div>
+```
+
 === drag ===
 === drop ===
 === froala ===
