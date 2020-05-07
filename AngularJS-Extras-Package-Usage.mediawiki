@@ -103,6 +103,19 @@ An example with all the current options in use
    type="text"
 >
 ```
+==== Parameters ====
+{|
+! Attribute !! Type !! Default !! Description
+|-
+! stratus-string-to-number || string ||  
+| By Default, will simply display entries as a plain number. <br>With the option `<b>comma</b>`, a numbers will be delimited with the america comma delimitation schema.
+|-
+! positive || boolean || false
+| The displayed and backend number will be forced to always be a positive number. Negatives will be strip out and converted to positive.
+|-
+! integer || boolean || false
+| The displayed and backend number will be forced to be a whole number. Decimals will be removed. 
+|}
 
 === timestamp-to-date ===
 === trigger ===
