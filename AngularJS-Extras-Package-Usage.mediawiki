@@ -139,5 +139,28 @@ The following will display the inputted number `-123456789` as `123,456,789`
 |}
 
 === timestamp-to-date ===
+
+This directive intends to handle binding of a model to convert value as timestamp to date, the value is persisted into ng-model still timestamp type.
+
+==== Examples ====
+```html
+<input
+   stratus-timestamp-to-date
+   ng-model="object.dateValue" 
+   type="date"
+>
+```
+
 === trigger ===
+
+This directive intends to handle binding of a model to a function, triggered upon true
+
+==== Examples ====
+```html
+<span
+   stratus-trigger="$parent.itemTurnedTrue(selectedItem)"
+   ng-model="selectedItem"
+></span>
+```
+
 === validate ===
