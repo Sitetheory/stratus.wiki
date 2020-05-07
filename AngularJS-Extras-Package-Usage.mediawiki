@@ -21,7 +21,7 @@ All widgets are actively under heavy development and options/usages are subject 
 === single-click ===
 === src ===
 
-Used by added `<b>stratus-src</b>` to any Element, this directive is useful for altering any Element's background-image (css style) or src (attribute). Additionally, this may also be used to upscale an Sitetheory CDN derived image to a higher quality version based on the current size of the Element that it's loaded on.
+Used by adding `<b>stratus-src</b>` to any Element, this directive is useful for altering any Element's background-image (css style) or src (attribute). Additionally, this may also be used to upscale an Sitetheory CDN derived image to a higher quality version based on the current size of the Element that it's loaded on.
 
 ==== Examples ====
 Directive added on to any normal image to attempt to progressive-load a higher quality image from Sitetheory CDN
@@ -81,6 +81,29 @@ Directive added to any Element with `<b>stratus-src-version="false"</b>` will st
 |}
 
 === string-to-number ===
+
+Used by adding `<b>stratus-string-to-number</b>` to Input Element, this directive is useful for altering/keeping a held model variable as purely a number, while giving the human user a formatted display such as being american comma delimited, forced decimal points, or prevention of non-number characters. Mostly intended for use on a Text type Input field, a human can enter normally unusable strings and they'll be converted into their number counterparts in the back, while removing the usable text.
+
+==== Examples ====
+The bare minimum needed to function will be the directive call and a angular model/variable to bind to.
+```html
+<input 
+   stratus-string-to-number
+   ng-model="object.pureNumberVariable"
+   type="text"
+>
+```
+An example with all the current options in use
+```html
+<input 
+   stratus-string-to-number="comma"
+   positive="true"
+   integer="true"
+   ng-model="object.pureNumberVariable"
+   type="text"
+>
+```
+
 === timestamp-to-date ===
 === trigger ===
 === validate ===
