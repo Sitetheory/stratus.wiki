@@ -1,0 +1,128 @@
+[[Home]] / Packages / [[Swiper-Package|Swiper]]
+----
+(Under Construction. Extra data is here that is copied from other articles)
+= Map Widget Usage =
+
+We recommend appending `data-` to any Stratus HTML data attributes to be most compatible with all browsers. e.g.: <i>ng-model='model'</i> could be written as <i>data-ng-model='model'</i>. For shorthand and readability sake, we will omit appending this from data attributes in this informational.
+
+All widgets are actively under heavy development and options/usages are subject to possible changes.
+
+Stratus' Map Component was built as a wrapper for @angular/google-maps and the Google Maps Api.
+
+----
+
+== Map ==
+
+```html
+<script type="text/javascript">
+    window.markerVariables = [{
+        position: {lat: 38.5777676, lng: -121.507200},
+        title: 'Marker Title',
+        options: {
+            animation: 2
+        },
+        click: {
+            action: 'function',
+            function: (marker, markerSetting) => {
+                console.log('Was clicked~', marker)
+            }
+        }
+    }]},
+    click: {
+        action: 'function',
+        function: (marker, markerSetting) => {
+            console.log('Was clicked~', marker)
+        }
+    }
+}]
+</script>
+<sa-map
+   google-maps-key="AIzaSyBAyMH-A99yD5fHQPz7uzqk8glNJYGEqus"
+   markers="markerVariables"
+></sa-map>
+```
+```html
+<sa-map
+   google-maps-key="AIzaSyBAyMH-A99yD5fHQPz7uzqk8glNJYGEqus"
+   callback="Stratus.Instances['someKnownWidget'].mapCallback"
+   width="100%"
+   height="250px"
+   map-type="hybrid"
+></sa-map>
+```
+
+=== Widget Parameters ===
+
+{| 
+|+ Widget Parameters
+|-
+! Parameter !! Type !! Default !! Description
+|-
+! google-maps-key || string ||  
+| Client will need to provide a Google Maps Api key with Javascript access. Without a provided key, the map will default into 'Development Mode' and be known to the user that it's just for testing right now.
+<br/>See [https://developers.google.com/maps/documentation/embed/get-api-key| Google Documentation]
+|-
+! loop || boolean || true
+| During pagination, allows a the last slide to return to the very first slide.
+|-
+! autoplay || boolean<br>json || false
+| Automatically changes the slide at set time intervals.
+*json:
+** TODO: specify format for options of object, time (seconds or milliseconds?)
+|-
+! transition-effect || string || 'slide'
+| Sets the transition effect of pagination. i.e.: Changing to different slides.
+<br>Options: 'slide','fade,'cube,'coverflow','flip'
+* TODO: Some transitions seem to have trouble with lazyLoad that we'll need to work on
+|-
+! pagination || boolean<br>string<br>json || false
+| Set how the pagination display is rendered for this carousel, if any. Setting to false (default) displays no pagination.
+* boolean: true will deault to bullet pagination. false will disable pagination display
+* string: 'fraction', 'progressbar', 'progressbarOpposite', 'numberBullet', 'bullet'
+* json: TODO (move to another section)
+** clickable (boolean - default: false)
+** dynamicBullets (boolean - default: false)
+** dynamicMainBullets (integer - default: 1)
+** render (String): 'fraction', 'customFaction' (not complete), 'progressbar', 'progressbarOpposite', 'numberBullet', 'bullet'
+|-
+! init-now || reference ||
+| Specify a variable to watch. Delays initialization until provided variable exists/if not empty.
+<br>Useful for slideshows in which the slide data may not be available to render until after the page loads. Once `init-now` expresses true, the widget will attempt to initialize and use the provided slides.
+|-
+! slides-link-target || string || '_self'
+| If `slides` parameter doesn't have a [https://www.w3schools.com/tags/att_a_target.asp browser target], uses this option as its default instead of '_self'.
+|-
+! direction || 'horizontal'<br>'vertical' || 'horizontal'
+| Determine direction of slide movement.
+|-
+! round-lengths || boolean || true
+| Set to true to round values of slides width and height to prevent blurry texts on usual resolution screens (if you have such)
+|-
+! scale-height || boolean || true
+| Scales an image 'out' if it is too big for a the containing element to match to fit. Also centers all images that don't fit perfectly
+|-
+! allow-zoom || boolean || false
+| Allow Zooming into an image by double clicking or pinching on Mobile. Requires and force enabled scaleHeight
+|-
+! stretch-width || boolean || false
+| Allow image to stretch wider than the image provided to fill the element. May cause expected blurriness
+|-
+! auto-height || boolean || false
+| Resizes the entire element to match the height of the current slide. 
+<br><b>WARNING:</b> May cause resizing of this part of the page every time slide changes!
+|-
+! allow-touch-move || boolean || true
+| Allow moving the slides using a finger or mouse on slides directly (click/tap and drag)
+|-
+! lazy-load || boolean<br>json || true
+| Enables Lazy Loading to prevent everything from being fetched at once. This will lazy-load images only for the next and previous images to give a buffer.=
+|}
+
+=== SlideImage ===
+
+ TODO
+
+=== Examples ===
+
+
+ TODO
