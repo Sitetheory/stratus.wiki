@@ -1,6 +1,5 @@
-[[Home]] / Packages / [[Swiper-Package|Swiper]]
+[[Home]] / Packages / [[Map-Package|Map]]
 ----
-(Under Construction. Extra data is here that is copied from other articles)
 = Map Widget Usage =
 
 We recommend appending `data-` to any Stratus HTML data attributes to be most compatible with all browsers. e.g.: <i>ng-model='model'</i> could be written as <i>data-ng-model='model'</i>. For shorthand and readability sake, we will omit appending this from data attributes in this informational.
@@ -13,6 +12,15 @@ Stratus' Map Component was built as a wrapper for @angular/google-maps and the G
 
 == Map ==
 
+```html
+<sa-map
+   google-maps-key="AIzaSyBAyMH-A99yD5fHQPz7uzqk8glNJYGEqus"
+   callback="Stratus.Instances['someKnownWidget'].mapCallback"
+   width="100%"
+   height="250px"
+   map-type="hybrid"
+></sa-map>
+```
 ```html
 <script type="text/javascript">
     window.markerVariables = [{
@@ -41,15 +49,6 @@ Stratus' Map Component was built as a wrapper for @angular/google-maps and the G
    markers="markerVariables"
 ></sa-map>
 ```
-```html
-<sa-map
-   google-maps-key="AIzaSyBAyMH-A99yD5fHQPz7uzqk8glNJYGEqus"
-   callback="Stratus.Instances['someKnownWidget'].mapCallback"
-   width="100%"
-   height="250px"
-   map-type="hybrid"
-></sa-map>
-```
 
 === Widget Parameters ===
 
@@ -62,63 +61,40 @@ Stratus' Map Component was built as a wrapper for @angular/google-maps and the G
 | Client will need to provide a Google Maps Api key with Javascript access. Without a provided key, the map will default into 'Development Mode' and be known to the user that it's just for testing right now.
 <br/>See [https://developers.google.com/maps/documentation/embed/get-api-key| Google Documentation]
 |-
-! loop || boolean || true
-| During pagination, allows a the last slide to return to the very first slide.
+! callback || string<br>function || 
+| A callback function to handle a self referenced object or a string to the variable holding the same function. This callback function will run as soon as the Map component as initialized and is ready to use, providing itself as a parameter allow an external force to control the map with any public methods that are available.
 |-
-! autoplay || boolean<br>json || false
-| Automatically changes the slide at set time intervals.
-*json:
-** TODO: specify format for options of object, time (seconds or milliseconds?)
+! markers || string<br>MarkerSettings[] || 
+| <b>Recommend the above `callback` option instead due to performance.</b><br>
+An array of MarkerSettings (described supplied Typings) or a string to the variable holding the same MarkerSettings[]. If provided with a string to a variable, the Map component will continue to watch the variable for any updates/changes and modify the Markers displayed on the Map accordingly.
 |-
-! transition-effect || string || 'slide'
-| Sets the transition effect of pagination. i.e.: Changing to different slides.
-<br>Options: 'slide','fade,'cube,'coverflow','flip'
-* TODO: Some transitions seem to have trouble with lazyLoad that we'll need to work on
+! map-type || string || 'roadmap'
+| Set type of tiles displayed on the Map.
+<br>Options: 'roadmap', 'hybrid', 'satellite', 'terrain'
 |-
-! pagination || boolean<br>string<br>json || false
-| Set how the pagination display is rendered for this carousel, if any. Setting to false (default) displays no pagination.
-* boolean: true will deault to bullet pagination. false will disable pagination display
-* string: 'fraction', 'progressbar', 'progressbarOpposite', 'numberBullet', 'bullet'
-* json: TODO (move to another section)
-** clickable (boolean - default: false)
-** dynamicBullets (boolean - default: false)
-** dynamicMainBullets (integer - default: 1)
-** render (String): 'fraction', 'customFaction' (not complete), 'progressbar', 'progressbarOpposite', 'numberBullet', 'bullet'
+! zoom || number || 18
+| Set the zoom level that the Map starts at.
 |-
-! init-now || reference ||
-| Specify a variable to watch. Delays initialization until provided variable exists/if not empty.
-<br>Useful for slideshows in which the slide data may not be available to render until after the page loads. Once `init-now` expresses true, the widget will attempt to initialize and use the provided slides.
+! zoom-control || boolean || false
+| Set if the user is able to adjust the Map zoom level.
 |-
-! slides-link-target || string || '_self'
-| If `slides` parameter doesn't have a [https://www.w3schools.com/tags/att_a_target.asp browser target], uses this option as its default instead of '_self'.
+! scrollwheel || boolean || false
+| Set if the user can adjust the Map zoom level via the mouse scrollwheel.
 |-
-! direction || 'horizontal'<br>'vertical' || 'horizontal'
-| Determine direction of slide movement.
+! disable-double-click-zoom || boolean || false
+| Set if the user is prevent from zooming in when double clicking on a location.
 |-
-! round-lengths || boolean || true
-| Set to true to round values of slides width and height to prevent blurry texts on usual resolution screens (if you have such)
-|-
-! scale-height || boolean || true
-| Scales an image 'out' if it is too big for a the containing element to match to fit. Also centers all images that don't fit perfectly
-|-
-! allow-zoom || boolean || false
-| Allow Zooming into an image by double clicking or pinching on Mobile. Requires and force enabled scaleHeight
-|-
-! stretch-width || boolean || false
-| Allow image to stretch wider than the image provided to fill the element. May cause expected blurriness
-|-
-! auto-height || boolean || false
-| Resizes the entire element to match the height of the current slide. 
-<br><b>WARNING:</b> May cause resizing of this part of the page every time slide changes!
-|-
-! allow-touch-move || boolean || true
-| Allow moving the slides using a finger or mouse on slides directly (click/tap and drag)
-|-
-! lazy-load || boolean<br>json || true
-| Enables Lazy Loading to prevent everything from being fetched at once. This will lazy-load images only for the next and previous images to give a buffer.=
+! center || LatLng<br>LatLngLiteral ||
+| Set the coordinate where the map will initial center/focus on.
 |}
 
-=== SlideImage ===
+=== MarkerSettings ===
+
+ TODO
+
+=== LatLngLiteral ===
+
+ E.g. `{lat: 37.4220656, lng: -122.0862784}`
 
  TODO
 
