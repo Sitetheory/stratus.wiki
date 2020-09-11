@@ -11,6 +11,8 @@
 * [Core](https://github.com/Sitetheory/stratus/wiki/Core-Package)
 * [Idx](https://github.com/Sitetheory/stratus/wiki/Idx-Package)
 * * [Usage](https://github.com/Sitetheory/stratus/wiki/Idx-Package-Usage)
+* [Map](https://github.com/Sitetheory/stratus/wiki/Map-Package)
+* * [Usage](https://github.com/Sitetheory/stratus/wiki/Map-Package-Usage)
 * [React](https://github.com/Sitetheory/stratus/wiki/React-Package)
 * [Runtime](https://github.com/Sitetheory/stratus/wiki/Runtime-Package)
 * [Swiper](https://github.com/Sitetheory/stratus/wiki/Swiper-Package)
