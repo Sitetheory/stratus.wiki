@@ -8,6 +8,38 @@ All widgets are actively under heavy development and options/usages are subject 
 
 ----
 
+== Map ==
+
+```html
+<stratus-idx-map></stratus-idx-map>
+```
+
+```html
+<stratus-idx-map
+   list-id="idx_property_list_9"
+   google-maps-key="XxXxXxXxXxXx"
+></stratus-idx-map>
+```
+
+=== Widget Parameters ===
+
+<b>TODO</b>
+
+{| 
+! Parameter !! Type !! Default !! Description
+|-
+! list-id || string ||
+| Id of Idx List widget to attach to and render the available collection from. The counterpart List widget's `element-id` must be defined and the same as this `list-id` (See [[Idx-Package-Usage#property-list|Property List]]). Multiple Map widgets may attach to the same List widget but, this Map widget may only display a single collection at this time.
+|-
+! google-maps-key || string ||
+| Client will need to provide a Google Maps Api key with Javascript access. Without a provided key, the map will default into 'Development Mode' and be known to the user that it's just for testing right now.
+<br/>See [https://developers.google.com/maps/documentation/embed/get-api-key| Google Documentation]
+|-
+! template || string || 'map' || The file name in which is loaded for the view of the widget. The name will automatically be appended with '.component.min.html'. The default is 'map.component.html'.
+<br/><i>TODO</i>: Will need to allow setting a custom path of views outside the library directory.
+|}
+
+
 == Property List ==
 
 ```html
