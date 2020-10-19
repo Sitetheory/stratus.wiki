@@ -68,6 +68,19 @@ specified surrounding elements to maintain a proper. E.g.: `["#header-container"
 ! scrollwheel || boolean || false
 | Set if the user can adjust the Map zoom level via the mouse scrollwheel.
 |-
+! marker-click-scroll || boolean || false
+| Upon clicking a marker, attempt to scroll to the listing on the page.
+|-
+! marker-click-highlight || boolean || false
+| Upon clicking a marker, attempt to highlight the lighting on the page momentarily.
+|-
+! marker-icon || string ||
+| Set a default marker icon, providing a url path to the image
+|-
+! marker-icon-hover || string ||
+| Set a default marker icon on mouse hover-over, providing a url path to the image. By default there is none.
+<br>This is currently buggy if the mouse is moving too fast.
+|-
 ! template || string || 'map' || The file name in which is loaded for the view of the widget. The name will automatically be appended with '.component.min.html'. The default is 'map.component.html'.
 <br/><i>TODO</i>: Will need to allow setting a custom path of views outside the library directory.
 |}
