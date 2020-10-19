@@ -72,6 +72,24 @@ An array of MarkerSettings (described supplied Typings) or a string to the varia
 | Set type of tiles displayed on the Map.
 <br>Options: 'roadmap', 'hybrid', 'satellite', 'terrain'
 |-
+! height || string ||
+| Set a height for the displayed map. Suggested to pixel sizes such as `500px`.
+<br>If not set, map relies on default css auto loaded.
+|-
+! width || string ||
+| Set a width for the displayed map. Suggested to sizes such as `100%`.
+<br>If not set, map relies on default css auto loaded.
+|-
+! full-height || boolean || false
+| Set the map to retain 100% height of parent element (window/document by default)
+|-
+! full-height-minus-elements || string[] ||
+| Set the map to retain 100% height of parent element (window/document by default). Also removes from itself the height of
+specified surrounding elements to maintain a proper. E.g.: `["#header-container", ".sf-toolbarreset"]` to have a 100% page height map minus the height of a header and toolbar.
+|-
+! reference-parent || string || 'document'
+| For use with automatic sizing, what element should be referred to when process the full-height of a page. Possible options being `document`, `window`, and any document query selector, e.g. `#body-container`
+|-
 ! zoom || number || 18
 | Set the zoom level that the Map starts at.
 |-
