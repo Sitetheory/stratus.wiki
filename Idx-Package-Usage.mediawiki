@@ -43,14 +43,16 @@ All widgets are actively under heavy development and options/usages are subject 
 |-
 ! height || string ||
 | Set a height for the displayed map. Suggested to pixel sizes such as `500px`.
+<br>If not set, map relies on default css auto loaded.
 |-
 ! width || string ||
 | Set a width for the displayed map. Suggested to sizes such as `100%`.
+<br>If not set, map relies on default css auto loaded.
 |-
 ! full-height || boolean || false
 | Set the map to retain 100% height of parent element (window/document by default)
 |-
-! full-height-minus-elements || array ||
+! full-height-minus-elements || string[] ||
 | Set the map to retain 100% height of parent element (window/document by default). Also removes from itself the height of
 specified surrounding elements to maintain a proper. E.g.: `["#header-container", ".sf-toolbarreset"]` to have a 100% page height map minus the height of a header and toolbar.
 |-
