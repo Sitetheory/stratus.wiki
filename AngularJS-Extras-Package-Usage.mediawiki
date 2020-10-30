@@ -33,6 +33,29 @@ Intended to add the DOM events that https://github.com/angular/angular.js/blob/m
 === drag ===
 === drop ===
 === froala ===
+=== full-height ===
+
+Intended to force an element to be the entire height of a page by adjusting the element's style `height`. Includes option checks to remove from it the height of other specified elements, for example those above or below it.
+
+==== Examples ====
+```html
+<div 
+   stratus-full-height
+   full-height-minus-elements='["#header",".search-filter-top",".sf-toolbar"]'
+></div>
+```
+
+==== Parameters ====
+{|
+! Attribute !! Type !! Default !! Description
+|-
+! full-height-minus-elements || string[] (element selectors) ||  []
+| Set the element to retain 100% height of parent element (window/document by default). Also removes from itself the height of specified surrounding elements to maintain a proper. E.g.: `["#header-container"]` to have a 100% page height map minus the height of a header and toolbar.
+|-
+! full-height-reference-parent || string || 'document'
+| Which element should be referred to when processing the full-height of a page. Possible options being `document`, `window`, and any document query selector, e.g. `#body-container`
+|}
+
 === href ===
 === masonry ===
 === on-screen ===
