@@ -74,8 +74,11 @@ specified surrounding elements to maintain a proper. E.g.: `["#header-container"
 ! marker-click-highlight || boolean || false
 | Upon clicking a marker, attempt to highlight the lighting on the page momentarily.
 |-
+! marker-price || boolean ||
+| Enables Property Prices to be shown on the page atop markers.
+|-
 ! marker-icon || string ||
-| Set a default marker icon, providing a url path to the image
+| Set a default marker icon, providing a url path to the image.
 |-
 ! marker-icon-hover || string ||
 | Set a default marker icon on mouse hover-over, providing a url path to the image. By default there is none.
