@@ -6,6 +6,7 @@
 * [AngularJS](https://github.com/Sitetheory/stratus/wiki/AngularJS-Package)
 * [AngularJS-Extras](https://github.com/Sitetheory/stratus/wiki/AngularJS-Extras-Package)
 * * [Directives Usage](https://github.com/Sitetheory/stratus/wiki/AngularJS-Extras-Package-Directives-Usage)
+* * [Filters Usage](https://github.com/Sitetheory/stratus/wiki/AngularJS-Extras-Package-Filters-Usage)
 * [Backend](https://github.com/Sitetheory/stratus/wiki/Backend-Package)
 * [Boot](https://github.com/Sitetheory/stratus/wiki/Boot-Package)
 * [Core](https://github.com/Sitetheory/stratus/wiki/Core-Package)
