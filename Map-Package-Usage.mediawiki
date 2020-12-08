@@ -104,6 +104,19 @@ specified surrounding elements to maintain a proper. E.g.: `["#header-container"
 |-
 ! center || LatLng<br>LatLngLiteral ||
 | Set the coordinate where the map will initial center/focus on.
+|-
+! default-icon || string ||
+| Set a default marker icon, providing a url path to the image.
+|-
+! default-icon-hover || string ||
+| Set a default marker icon on mouse hover-over, providing a url path to the image. By default there is none.
+<br>This is currently buggy if the mouse is moving too fast.
+|-
+! default-icon-label-origin-x || number ||
+| When supplying a custom icon with a label, sets a position of position of the text, starting left on the x axis
+|-
+! default-icon-label-origin-y || number ||
+| When supplying a custom icon with a label, sets a position of position of the text, starting top on the y axis
 |}
 
 === MarkerSettings ===
