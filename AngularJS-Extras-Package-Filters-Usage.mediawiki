@@ -17,6 +17,7 @@ All widgets are actively under heavy development and options/usages are subject 
 === math ===
 === moment ===
 === numeral ===
+''Available in versions ^0.8.0''
 
 Used by adding `numeral` filter to a binding assignment, this directive is useful for altering the number format of the specified value. Some notable contains abbreviation features for display.
 
