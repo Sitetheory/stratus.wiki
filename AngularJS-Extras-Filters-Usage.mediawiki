@@ -1,0 +1,22 @@
+[[Home]] / Packages / [[AngularJS-Extras-Package|AngularJS Extras]]
+----
+= AngularJS Extras - Filters Usage =
+
+Filters are intended for usage within `ng-bind` and `` assignments. 
+
+All widgets are actively under heavy development and options/usages are subject to possible changes.
+
+----
+
+== Filters ==
+
+=== age ===
+=== gravatar ===
+=== isArray ===
+=== map ===
+=== math ===
+=== moment ===
+=== numeral ===
+=== reduce ===
+=== toArray ===
+=== truncate ===
