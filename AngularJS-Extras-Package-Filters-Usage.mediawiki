@@ -2,7 +2,7 @@
 ----
 = AngularJS Extras - Filters Usage =
 
-Filters are intended for usage within `ng-bind` and `` assignments. 
+Filters are intended for usage within `ng-bind` and `<nowiki>{{ }}</nowiki>` assignments. 
 
 All widgets are actively under heavy development and options/usages are subject to possible changes.
 
@@ -17,6 +17,34 @@ All widgets are actively under heavy development and options/usages are subject 
 === math ===
 === moment ===
 === numeral ===
+
+Used by adding `numeral` filter to a binding assignment, this directive is useful for altering the number format of the specified value. Some notable contains abbreviation features for display.
+
+==== Examples ====
+With a scope.value being `1234567`, this display would output `1.2m`
+```html
+<span>{{ scope.value | numeral }}</span>
+```
+With a scope.value being `1234567`, this display would output `$1.2m`
+```html
+<span ng-bind="scope.value | numeral:{format:'$0[.]0a'}"></span>
+```
+With a scope.value being `1234567`, this display would output `1.23m`
+```html
+<span ng-bind="scope.value | numeral:{maxDecimals:2}"></span>
+```
+
+==== Parameters ====
+{|
+! Attribute !! Type !! Default !! Description
+|-
+! maxDecimals || number || 1 
+| If using the default `format`, this will set the maximum number of decimal spaces allowed in the output. Defaults to 1.
+|-
+! format || string || '0[.]0a'
+| Set a specific numeric output format to display. All possible formatting options can be found at http://numeraljs.com/#format
+|}
+
 === reduce ===
 === toArray ===
 === truncate ===
