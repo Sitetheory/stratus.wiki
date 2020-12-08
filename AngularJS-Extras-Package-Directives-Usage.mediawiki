@@ -1,6 +1,6 @@
 [[Home]] / Packages / [[AngularJS-Extras-Package|AngularJS Extras]]
 ----
-= AngularJS Extras Usage =
+= AngularJS Extras - Directives Usage =
 
 We recommend appending `data-` to any Stratus HTML data attributes to be most compatible with all browsers. e.g.: <i>ng-model='model'</i> could be written as <i>data-ng-model='model'</i>. For shorthand and readability sake, we will omit appending this from data attributes in this informational.
 
