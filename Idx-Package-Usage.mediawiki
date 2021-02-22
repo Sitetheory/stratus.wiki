@@ -335,4 +335,11 @@ Defaults to:
 ```js
 ['001234567']
 ```
+|-
+! OfficeNumber || string[] || Listings with Listing/Buyer (or Co Listing/Buyer) Office.
+<br>May not yet be available to certain MLS' that do not provide the State License on Listings.
+<br>Example:
+```js
+['12345']
+```
 |}
