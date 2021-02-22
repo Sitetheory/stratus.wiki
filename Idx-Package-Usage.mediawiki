@@ -163,6 +163,10 @@ specified surrounding elements to maintain a proper. E.g.: `["#header-container"
 |-
 ! query || json ||
 | See [[Idx-Package-Usage#query-options|Query Options]] below
+|-
+! query-* || json ||
+| See [[Idx-Package-Usage#query-options|Query Options]] below.
+<br>In place of `query` above, individual query properties may also be added to. these include `where`, `service`, `per-page` and `order`
 |}
 
 == Property Details ==
