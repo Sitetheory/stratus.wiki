@@ -74,7 +74,7 @@ specified surrounding elements to maintain a proper. E.g.: `["#header-container"
 ! marker-click-highlight || boolean || false
 | Upon clicking a marker, attempt to highlight the lighting on the page momentarily.
 |-
-! marker-price || boolean ||
+! marker-price || boolean || false
 | Enables Property Prices to be shown on the page atop markers.
 |-
 ! marker-icon || string ||
