@@ -1,6 +1,6 @@
 == Stratus ==
 * [[Home]]
-* Installation
+* [[Installation|Installation]]
 ==== Packages ====
 * [[Angular-Package|Angular]]
 * [[AngularJS-Package|AngularJS]]
