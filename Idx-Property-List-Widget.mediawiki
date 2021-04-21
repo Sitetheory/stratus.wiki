@@ -1,4 +1,4 @@
-[[Home]] / Packages / [[Idx-Package|Idx]]
+[[Home]] / Packages / [[Idx-Package|Idx]] / [[Idx-Package-Usage|Usage]]
 ----
 = Idx Property List Widget =
 
