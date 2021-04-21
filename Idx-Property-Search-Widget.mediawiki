@@ -30,6 +30,11 @@ All widgets are actively under heavy development and options/usages are subject 
 ! list-id || string ||  
 | Id of Property List widget to attach and control. The counterpart Property List widget's `element-id` must be defined and the same as this `list-id` (See [[Idx-Package-Usage#property-list|Property List]]). Multiple Search widgets may attach to the same List widget but, a Search widget may only control a single List widget.
 |-
+
+! init-now || boolean<br>(bound) ||  
+| Two-way bound option. When needing to provide data/options to this widget in an async environment, this initialization can be delayed by supplying a bound variable to notify when the data is ready.
+<br>e.g. `init-now="model.completed"`
+|-
 ! token-url || string ||
 | To determine what datasources the Idx widgets are able to pull from and their temporary credentials, a `token-url` directs to the location that manages this widget's subscription and provides what Idx servers it has access to.
 |-
