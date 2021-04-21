@@ -13,6 +13,7 @@
 * [Idx](https://github.com/Sitetheory/stratus/wiki/Idx-Package)
 * * [Usage](https://github.com/Sitetheory/stratus/wiki/Idx-Package-Usage)
 * * Widgets
+* * * Disclaimer
 * * * [Map](https://github.com/Sitetheory/stratus/wiki/Idx-Map-Widget)
 * * * [Property List](https://github.com/Sitetheory/stratus/wiki/Idx-Property-List-Widget)
 * * * [Property Details](https://github.com/Sitetheory/stratus/wiki/Idx-Property-Details-Widget)
