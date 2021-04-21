@@ -1,5 +1,5 @@
 == Stratus ==
-* [[|Home]]
+* [[Home]]
 * Installation
 ==== Packages ====
 * [[Angular-Package|Angular]]
