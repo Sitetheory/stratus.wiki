@@ -12,8 +12,8 @@ All widgets are actively under heavy development and options/usages are subject 
 * [[Idx-Map-Widget|Map]]
 * [[Idx-Member-List-Widget|Member List]]
 * [[Idx-Member-Search-Widget|Member Search]]
-* [[Idx-Property-List-Widget|Property List]]
 * [[Idx-Property-Details-Widget|Property Details]]
+* [[Idx-Property-List-Widget|Property List]]
 * [[Idx-Property-Search-Widget|Property Search]]
 
 == Variables ==
