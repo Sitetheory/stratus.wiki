@@ -12,6 +12,11 @@
 * [Core](https://github.com/Sitetheory/stratus/wiki/Core-Package)
 * [Idx](https://github.com/Sitetheory/stratus/wiki/Idx-Package)
 * * [Usage](https://github.com/Sitetheory/stratus/wiki/Idx-Package-Usage)
+* * Widgets
+* * * [Map](https://github.com/Sitetheory/stratus/wiki/Idx-Map-Widget)
+* * * [Property List](https://github.com/Sitetheory/stratus/wiki/Idx-Property-List-Widget)
+* * * [Property Details](https://github.com/Sitetheory/stratus/wiki/Idx-Property-Details-Widget)
+* * * [Property Search](https://github.com/Sitetheory/stratus/wiki/Idx-Property-Search-Widget)
 * [Map](https://github.com/Sitetheory/stratus/wiki/Map-Package)
 * * [Usage](https://github.com/Sitetheory/stratus/wiki/Map-Package-Usage)
 * [React](https://github.com/Sitetheory/stratus/wiki/React-Package)
