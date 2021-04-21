@@ -21,7 +21,7 @@ All widgets are actively under heavy development and options/usages are subject 
 ></stratus-idx-property-details>
 ```
 
-=== Widget Parameters ===
+== Widget Parameters ==
 
 <b>TODO</b>
 
