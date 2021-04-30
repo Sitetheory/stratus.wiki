@@ -105,9 +105,15 @@ All widgets are actively under heavy development and options/usages are subject 
 | When enabled, will attempt to hide the disclaimer within this List, so long as the IDX used's disclaimer is detected else on the page via the stratusIdxDisclaimer widget.
 <br/><i>TODO</i>: Documentation coming soon
 |-
-! displayPerRow || number || 2
+! display-order-options || boolean || true
+| By default, it will display the sort dropdown.
+|-
+! display-per-row || number || 2
 | Set the number of rows to display in a List (if the template supports this option). This updates the textual option
 |-
-! displayPerRowText || string || 'two'
+! display-per-row-text || string || 'two'
 | Set the number of rows to display in a List (if the template supports this option). This updates the numeral option
+|-
+! display-pager || boolean || true
+| 
 |}
