@@ -95,10 +95,10 @@ All widgets are actively under heavy development and options/usages are subject 
 | On widget load, immediately attempt to search for and display the current query results. Disable this for times that you wish to not populate results until a user performs an action such as clicking a button.
 |-
 ! query || json ||
-| See [[Idx-Package-Usage#query-options|Query Options]] below
+| See [[Idx-Package-Usage#query-options|Query Options]]
 |-
 ! query-* || json<br>string<br>number ||
-| See [[Idx-Package-Usage#query-options|Query Options]] below.
+| See [[Idx-Package-Usage#query-options|Query Options]]
 <br>In place of `query` above, individual query properties may also be added to. these include `where`, `service`, `per-page` and `order`
 |-
 ! hide-disclaimer || boolean || false
