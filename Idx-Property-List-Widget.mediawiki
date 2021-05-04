@@ -103,7 +103,7 @@ All widgets are actively under heavy development and options/usages are subject 
 |-
 ! hide-disclaimer || boolean || false
 | When enabled, will attempt to hide the disclaimer within this List, so long as the IDX used's disclaimer is detected else on the page via the stratusIdxDisclaimer widget.
-<br/><i>TODO</i>: Documentation coming soon
+<br/>See [[Idx-Disclaimer-Widget|Idx Disclaimer Widget]]
 |-
 ! display-order-options || boolean || true
 | By default, it will display the sort dropdown.
