@@ -13,9 +13,48 @@ All widgets are actively under heavy development and options/usages are subject 
 === age ===
 === gravatar ===
 === isArray ===
+=== luxon ===
+''Available in versions ^0.14.0''
+
+A modern replacement for Moment.
+
+==== Examples ====
+
+```html
+<span data-ng-bind="scope.dateTime  | luxon:{unix:false, format:'h:mm a', tz:options.timeZone}"></span>
+```
+
+==== Parameters ====
+{|
+! Attribute !! Type !! Default !! Description
+|-
+! unix || boolean || true 
+| If true, filter expects the supplied number to be a unix timestamp in seconds
+|-
+! since || boolean || false
+| If true, formats the wording to be in past tense, with the time difference between then and now. E.g. "an hour". If in the page, "ago" is used
+|-
+|-
+! diff || number<br>datetime || 
+| Difference between two dates (as a number)
+|-
+! relative || string || '1w'
+| 
+|-
+! duration || string || 'days'
+| Used with 'diff' to display the incremental between: seconds, minutes, hours, days, weeks, months, years
+|-
+! format || string || 'LLL d yyyy, h:mma'
+| The format in which to display (if not using `''since''`. Formats can be found at https://moment.github.io/luxon/#/formatting?id=table-of-tokens.
+|-
+! tz || string ||
+| The timezone to convert from
+|}
+
 === map ===
 === math ===
 === moment ===
+Being replaced with Luxon.
 
 ==== Examples ====
 
