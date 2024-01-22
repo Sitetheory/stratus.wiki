@@ -32,7 +32,7 @@ A modern replacement for Moment.
 | If true, filter expects the supplied number to be a unix timestamp in seconds
 |-
 ! since || boolean || false
-| If true, formats the wording to be in past tense, with the time difference between then and now. E.g. "an hour". If in the page, "ago" is used
+| If true, formats the wording to be in past tense, with the time difference between then and now. E.g. "an hour". If in the past, "ago" is used
 |-
 |-
 ! diff || number<br>datetime || 
