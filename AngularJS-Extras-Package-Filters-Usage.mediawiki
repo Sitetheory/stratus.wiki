@@ -47,8 +47,8 @@ A modern replacement for Moment.
 ! format || string || 'LLL d yyyy, h:mma'
 | The format in which to display (if not using `''since''`. Formats can be found at https://moment.github.io/luxon/#/formatting?id=table-of-tokens.
 |-
-! tz || string ||
-| The timezone to convert from
+! tz || string || local
+| The timezone to display in
 |}
 
 === map ===
