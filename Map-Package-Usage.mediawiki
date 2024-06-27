@@ -23,26 +23,37 @@ Stratus' Map Component was built as a wrapper for @angular/google-maps and the G
 ```
 ```html
 <script type="text/javascript">
-    window.markerVariables = [{
-        position: {lat: 38.5777676, lng: -121.507200},
-        title: 'Marker Title',
-        options: {
-            animation: 2
-        },
+  window.markerVariables = [
+    {
+      position: {lat: 38.5777676, lng: -121.507200},
+      title: 'Marker Title 1',
+      options: {
+        animation: 2,
         click: {
-            action: 'function',
-            function: (marker, markerSetting) => {
-                console.log('Was clicked~', marker)
-            }
+          action: 'function',
+          function: (marker, markerSetting) => {
+            console.log('Marker 1 was clicked~', marker)
+          }
         }
-    }]},
-    click: {
-        action: 'function',
-        function: (marker, markerSetting) => {
-            console.log('Was clicked~', marker)
+      }
+    },
+    {
+      position: {lat: 37.2757271, lng: -122.121460},
+      title: 'Marker Title 2',
+      label: {
+        // The text to be displayed in the label
+        text: '2',
+        // The color of the label text
+        color: '#333'
+      },
+      options: {
+        click: {
+          action: 'open',
+          content: '<span>Marker 2 popup contents</span>'
         }
+      }
     }
-}]
+  ]
 </script>
 <sa-map
    google-maps-key="AIzaSyBAyMH-A99yD5fHQPz7uzqk8glNJYGEqus"
